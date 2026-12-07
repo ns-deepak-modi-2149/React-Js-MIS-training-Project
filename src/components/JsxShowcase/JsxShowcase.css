@@ -1,0 +1,31 @@
+.jsx-showcase {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.jsx-showcase__item {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border);
+}
+
+.jsx-showcase__item p {
+  margin: 0.4rem 0 0;
+}
+
+.jsx-showcase__toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.jsx-showcase__list {
+  margin: 0.5rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.jsx-showcase__list .is-done {
+  color: var(--success);
+}
