@@ -1,0 +1,53 @@
+.drilling__switch {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.drilling__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.drilling__panel h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+.level {
+  padding: 0.6rem 0.75rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+}
+
+.level .level {
+  margin-top: 0.4rem;
+  background: #fff;
+}
+
+.level__name {
+  margin: 0 0 0.4rem;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.85rem;
+}
+
+.level__name small {
+  color: var(--text-muted);
+  font-family: system-ui, sans-serif;
+}
+
+.badge {
+  display: flex;
+  flex-direction: column;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--brand-600);
+  color: #fff;
+}
+
+.badge span {
+  font-size: 0.85rem;
+  opacity: 0.85;
+}

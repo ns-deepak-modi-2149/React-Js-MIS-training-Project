@@ -1,0 +1,23 @@
+.child {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--brand-100);
+  background: var(--brand-50);
+}
+
+.child--high {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.child__meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.child__message {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
