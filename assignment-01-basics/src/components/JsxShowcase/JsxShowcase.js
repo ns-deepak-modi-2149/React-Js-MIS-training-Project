@@ -14,7 +14,7 @@ const TOPICS = [
  */
 function JsxShowcase() {
   const [showCompleted, setShowCompleted] = useState(true);
-  const user = { firstName: 'Deepak' };
+  const user = { firstName: 'Harman', role: 'QA Engineer' };
   const visibleTopics = showCompleted ? TOPICS : TOPICS.filter((t) => !t.done);
   const completedCount = TOPICS.filter((t) => t.done).length;
 
@@ -24,7 +24,7 @@ function JsxShowcase() {
       <div className="jsx-showcase__item">
         <span className="tag">Expressions</span>
         <p>
-          Hello {user.firstName} — today is{' '}
+          Hello {user.firstName} ({user.role}) — today is{' '}
           {new Date().toLocaleDateString('en-IN', { weekday: 'long' })}.
         </p>
       </div>

@@ -45,7 +45,7 @@ The result is a plain object (a *React element*) roughly like
 **Example 2 — embedding expressions**
 
 ```jsx
-const user = { name: 'Deepak' };
+const user = { name: 'Harman' };
 const el = <p>Welcome, {user.name.toUpperCase()}!</p>;
 ```
 
@@ -57,7 +57,7 @@ const el = React.createElement('p', null, 'Welcome, ', user.name.toUpperCase(), 
 
 ```jsx
 <div>
-  <Greeting name="Deepak" />
+  <Greeting name="Harman" />
   <button onClick={handleClick}>Click</button>
 </div>
 ```
@@ -66,7 +66,7 @@ const el = React.createElement('p', null, 'Welcome, ', user.name.toUpperCase(), 
 React.createElement(
   'div',
   null,
-  React.createElement(Greeting, { name: 'Deepak' }),
+  React.createElement(Greeting, { name: 'Harman' }),
   React.createElement('button', { onClick: handleClick }, 'Click')
 );
 ```

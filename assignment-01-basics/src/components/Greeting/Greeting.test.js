@@ -18,8 +18,8 @@ describe('<Greeting />', () => {
   const morning = new Date(2026, 0, 1, 9, 0);
 
   it('greets the user by name', () => {
-    render(<Greeting name="Deepak" date={morning} />);
-    expect(screen.getByRole('heading')).toHaveTextContent('Good morning, Deepak!');
+    render(<Greeting name="Harman" date={morning} />);
+    expect(screen.getByRole('heading')).toHaveTextContent('Good morning, Harman!');
   });
 
   it('falls back to "Guest" when no name or a blank name is given', () => {

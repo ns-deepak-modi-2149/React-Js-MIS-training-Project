@@ -57,6 +57,9 @@ cd my-react-app
 npm start
 ```
 
+(For submission the project was then placed in the `assignment-01-basics` folder of the
+`react-js-training` repository.)
+
 **Why `my-react-app` and not `MyReactApp`?**
 npm package names cannot contain capital letters, so `npx create-react-app MyReactApp` fails with
 *"name can no longer contain capital letters"*. The project folder/package is therefore
