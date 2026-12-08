@@ -1,0 +1,84 @@
+// Sass CSS Module — Sass features (variables, mixins, nesting, functions)
+// compiled to plain CSS, with class names scoped like any CSS Module.
+@use 'sass:color';
+
+$brand: #4f46e5;
+$danger: #dc2626;
+$radius: 8px;
+$border: #e2e8f0;
+
+@mixin button-variant($bg, $fg: #fff) {
+  background: $bg;
+  color: $fg;
+  border-color: $bg;
+
+  &:hover:not(:disabled) {
+    background: color.adjust($bg, $lightness: -8%);
+  }
+}
+
+.controls {
+  display: grid;
+  gap: 1rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.button {
+  min-width: 4.5rem;
+  padding: 0.6rem 1.1rem;
+  font: inherit;
+  font-weight: 700;
+  border: 1px solid transparent;
+  border-radius: $radius;
+  cursor: pointer;
+  transition: background-color 0.15s, transform 0.05s;
+
+  &:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  &:focus-visible {
+    outline: 3px solid color.adjust($brand, $lightness: 30%);
+    outline-offset: 2px;
+  }
+}
+
+.primary {
+  @include button-variant($brand);
+}
+
+.secondary {
+  @include button-variant($danger);
+}
+
+.ghost {
+  @include button-variant(#fff, #0f172a);
+  border-color: $border;
+}
+
+.async {
+  @include button-variant(#0f172a);
+  width: 100%;
+}
+
+.step {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+
+  input[type='range'] {
+    width: 100%;
+    accent-color: $brand;
+  }
+}

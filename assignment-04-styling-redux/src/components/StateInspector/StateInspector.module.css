@@ -1,0 +1,10 @@
+.inspector {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border-radius: 10px;
+  background: #0f172a;
+  color: #a5f3fc;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  overflow-x: auto;
+}
