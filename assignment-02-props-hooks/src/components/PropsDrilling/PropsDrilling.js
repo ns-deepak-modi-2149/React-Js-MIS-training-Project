@@ -5,7 +5,7 @@ import checkProps from '../../utils/checkProps';
 import './PropsDrilling.css';
 
 const USERS = [
-  { id: 1, name: 'Harman', role: 'QA Engineer' },
+  { id: 1, name: 'Deepak', role: 'Frontend Developer' },
   { id: 2, name: 'Priya', role: 'Frontend Developer' },
 ];
 

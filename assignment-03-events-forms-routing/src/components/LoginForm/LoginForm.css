@@ -1,0 +1,76 @@
+.login-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.login-form__field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.login-form__field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.login-form__field .field__input[aria-invalid='true'] {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.login-form__password {
+  position: relative;
+  display: flex;
+}
+
+.login-form__password .field__input {
+  flex: 1;
+  padding-right: 4rem;
+}
+
+.login-form__toggle {
+  position: absolute;
+  right: 0.35rem;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 0.25rem 0.55rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--brand-600);
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-form__toggle:hover {
+  background: var(--brand-50);
+}
+
+.login-form__error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #b91c1c;
+}
+
+.login-form__alert {
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  font-size: 0.9rem;
+}
+
+.login-form__remember {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.login-form__submit {
+  width: 100%;
+  padding: 0.7rem;
+}

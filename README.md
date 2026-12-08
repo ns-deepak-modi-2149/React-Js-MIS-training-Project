@@ -1,6 +1,6 @@
 # React JS Training — Assignments
 
-React JS training assignments by **Harmanpreet Singh**.
+React JS training assignments by **Deepak Modi**.
 Each assignment is a self-contained React app in its own folder.
 
 | # | Assignment | Topics | Status |

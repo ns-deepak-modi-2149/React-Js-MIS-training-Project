@@ -14,7 +14,7 @@ const TOPICS = [
  */
 function JsxShowcase() {
   const [showCompleted, setShowCompleted] = useState(true);
-  const user = { firstName: 'Harman', role: 'QA Engineer' };
+  const user = { firstName: 'Deepak', role: 'Frontend Developer' };
   const visibleTopics = showCompleted ? TOPICS : TOPICS.filter((t) => !t.done);
   const completedCount = TOPICS.filter((t) => t.done).length;
 

@@ -16,7 +16,7 @@ import './App.css';
  */
 function App() {
   // Lifting state up: App owns `name` and passes it down to Greeting as a prop.
-  const [name, setName] = useState('Harman');
+  const [name, setName] = useState('Deepak');
 
   return (
     <div className="app">

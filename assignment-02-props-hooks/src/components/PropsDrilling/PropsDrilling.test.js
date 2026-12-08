@@ -6,8 +6,8 @@ import { useUser } from '../../context/UserContext';
 describe('<PropsDrilling />', () => {
   it('shows the same user in both the drilled and the context tree', () => {
     render(<PropsDrilling />);
-    expect(within(screen.getByTestId('drilling-panel')).getByText('Harman')).toBeInTheDocument();
-    expect(within(screen.getByTestId('context-panel')).getByText('Harman')).toBeInTheDocument();
+    expect(within(screen.getByTestId('drilling-panel')).getByText('Deepak')).toBeInTheDocument();
+    expect(within(screen.getByTestId('context-panel')).getByText('Deepak')).toBeInTheDocument();
   });
 
   it('updates both trees when the user changes', () => {
