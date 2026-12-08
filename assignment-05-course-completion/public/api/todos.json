@@ -1,0 +1,74 @@
+[
+  {
+    "id": "t1",
+    "title": "Complete React assignment 5",
+    "description": "Build the course-completion todo app with Redux Toolkit, React Router and CSS Modules.",
+    "category": "learning",
+    "image": "/images/learning.svg",
+    "completed": false,
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "t2",
+    "title": "Prepare sprint demo",
+    "description": "Collect screenshots and talking points for Friday's sprint review with the product team.",
+    "category": "work",
+    "image": "/images/work.svg",
+    "completed": false,
+    "createdAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "t3",
+    "title": "Write Playwright smoke tests",
+    "description": "Cover login, dashboard and logout flows; run them in CI on every pull request.",
+    "category": "work",
+    "image": "/images/work.svg",
+    "completed": true,
+    "createdAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "t4",
+    "title": "Read about React Server Components",
+    "description": "Go through the official docs and note where they differ from client components.",
+    "category": "learning",
+    "image": "/images/learning.svg",
+    "completed": false,
+    "createdAt": "2026-12-04T09:00:00.000Z"
+  },
+  {
+    "id": "t5",
+    "title": "Evening walk",
+    "description": "30 minutes around the park — no phone, just a podcast.",
+    "category": "health",
+    "image": "/images/health.svg",
+    "completed": true,
+    "createdAt": "2026-12-05T09:00:00.000Z"
+  },
+  {
+    "id": "t6",
+    "title": "Buy groceries",
+    "description": "Milk, paneer, atta, seasonal vegetables and fruit for the week.",
+    "category": "shopping",
+    "image": "/images/shopping.svg",
+    "completed": false,
+    "createdAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "t7",
+    "title": "Call parents",
+    "description": "Weekly catch-up call on Sunday evening.",
+    "category": "personal",
+    "image": "/images/personal.svg",
+    "completed": false,
+    "createdAt": "2026-12-07T09:00:00.000Z"
+  },
+  {
+    "id": "t8",
+    "title": "Update CV and LinkedIn",
+    "description": "Add recent automation and React projects; refresh the summary section.",
+    "category": "personal",
+    "image": "/images/personal.svg",
+    "completed": false,
+    "createdAt": "2026-12-01T09:00:00.000Z"
+  }
+]

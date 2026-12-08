@@ -1,0 +1,76 @@
+.form {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.row {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: 1fr;
+}
+
+/* Title and category side by side on wider screens */
+@media (min-width: 640px) {
+  .row {
+    grid-template-columns: 1fr 180px;
+  }
+}
+
+.field {
+  display: grid;
+  gap: 0.3rem;
+  align-content: start;
+}
+
+.field label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.optional {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 4.5rem;
+}
+
+.error {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--danger-text);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.count {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.countOver {
+  composes: count;
+  color: var(--danger-text);
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.success {
+  flex: 1;
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--success);
+}

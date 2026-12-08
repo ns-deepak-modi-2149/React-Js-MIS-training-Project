@@ -1,0 +1,39 @@
+.list {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.panel {
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 640px) {
+  .panel {
+    padding: 1.5rem;
+  }
+}
+
+.heading {
+  margin: 0 0 0.9rem;
+  font-size: 1.2rem;
+}
+
+.results {
+  display: grid;
+  gap: 1rem;
+}
+
+.resultsHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.resultsHeader .heading {
+  margin: 0;
+}
